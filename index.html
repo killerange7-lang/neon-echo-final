@@ -1,0 +1,197 @@
+﻿<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEON ECHO - Accueil</title>
+  <link rel="icon" type="image/png" href="images/logo-neon.png" />
+  <meta name="description" content="Encyclopedie numerique sur la musique moderne: artistes, genres, culture et innovation sonore." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6b21a8',
+            neoncyan: '#22d3ee',
+            neonmagenta: '#ec4899',
+            neonlime: '#bef575',
+            darkbg: '#0a061f'
+          },
+          fontFamily: {
+            display: ['Orbitron', 'sans-serif'],
+            body: ['Sora', 'sans-serif']
+          },
+          boxShadow: {
+            glow: '0 0 0 1px rgba(34, 211, 238, 0.3), 0 0 25px rgba(236, 72, 153, 0.25)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <style>
+    body { background: #070019; color: #f8fafc; font-family: 'Sora', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-darkbg text-slate-100 font-body">
+  <div class="relative isolate">
+    <div class="pointer-events-none absolute inset-0 -z-10">
+      <div class="absolute -top-28 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-neonmagenta/15 blur-3xl"></div>
+      <div class="absolute top-36 left-10 h-56 w-56 rounded-full bg-neoncyan/15 blur-3xl"></div>
+      <div class="absolute bottom-10 right-10 h-64 w-64 rounded-full bg-primary/20 blur-3xl"></div>
+    </div>
+
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-white/10 backdrop-blur-md">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-5 sm:px-6 lg:px-8" aria-label="Navigation principale">
+        <a href="index.html" class="flex items-center gap-3">
+          <i class="fa-solid fa-music text-2xl text-neoncyan sm:text-3xl" aria-hidden="true"></i>
+          <span class="text-2xl font-bold tracking-tight sm:text-3xl bg-gradient-to-r from-neoncyan to-neonmagenta bg-clip-text text-transparent">NEON ECHO</span>
+        </a>
+      <ul class="flex items-center gap-3 text-sm font-medium sm:gap-8 sm:text-base">
+        <li><a data-nav href="index.html" class="text-white transition hover:text-neoncyan">Accueil</a></li>
+        <li><a data-nav href="liste.html" class="text-white transition hover:text-neoncyan">Liste</a></li>
+        <li><a data-nav href="article.html" class="text-white transition hover:text-neoncyan">Detail</a></li>
+      </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <p class="inline-flex items-center gap-2 rounded-full border border-neoncyan/40 bg-neoncyan/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-neoncyan">
+              Encyclopedie Numerique
+            </p>
+            <h1 class="mt-5 font-display text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+              Musique Moderne:
+              <span class="bg-gradient-to-r from-neonmagenta to-neoncyan bg-clip-text text-transparent">l'energie d'une generation</span>
+            </h1>
+            <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-300">
+              Explore les genres, les artistes et les innovations qui faconnent la musique moderne. Du hip-hop a l'electro, de la pop alternative a l'afro-fusion.
+            </p>
+
+            <form class="mt-8" aria-label="Recherche d'articles (factice)">
+              <label for="search" class="sr-only">Rechercher un article</label>
+              <div class="flex flex-col gap-3 sm:flex-row">
+                <input id="search" type="text" placeholder="Rechercher un artiste, un genre, une tendance..." class="w-full rounded-xl border border-white/20 bg-white/5 px-4 py-3 text-sm shadow-sm outline-none transition focus:border-neoncyan focus:ring-2 focus:ring-neoncyan/40" />
+                <button type="button" class="rounded-xl bg-gradient-to-r from-primary to-neonmagenta px-5 py-3 text-sm font-semibold text-white shadow-glow transition hover:opacity-90">
+                  Rechercher
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="relative mx-auto w-full max-w-lg">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80" alt="Concert de musique moderne avec foule et scene lumineuse" class="h-[350px] w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/20" />
+            <div class="absolute -bottom-5 -left-5 rounded-xl border border-neonlime/30 bg-neonlime/20 px-4 py-2 text-sm font-semibold text-slate-900 backdrop-blur">
+              +120 articles musicaux
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 pb-20 sm:px-6 lg:px-8" aria-labelledby="categories-title">
+        <div>
+          <h2 id="categories-title" class="font-display text-3xl font-bold">Categories Principales</h2>
+          <p class="mt-2 text-sm text-slate-300">Un point d'entree rapide vers les grandes thematiques de l'encyclopedie.</p>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <a href="liste.html" class="group rounded-2xl border border-white/15 bg-white/5 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-neoncyan hover:shadow-glow">
+            <h3 class="font-display text-lg font-semibold text-neoncyan">Genres Musicaux</h3>
+            <p class="mt-2 text-sm text-slate-300">Hip-hop, pop, electro, trap, afrobeat et plus.</p>
+          </a>
+
+          <a href="liste.html" class="group rounded-2xl border border-white/15 bg-white/5 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-neonmagenta hover:shadow-glow">
+            <h3 class="font-display text-lg font-semibold text-neonmagenta">Artistes Influents</h3>
+            <p class="mt-2 text-sm text-slate-300">Figures majeures et nouveaux talents mondiaux.</p>
+          </a>
+
+          <a href="liste.html" class="group rounded-2xl border border-white/15 bg-white/5 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-neonlime hover:shadow-glow">
+            <h3 class="font-display text-lg font-semibold text-neonlime">Culture et Societe</h3>
+            <p class="mt-2 text-sm text-slate-300">Impact social des tendances musicales actuelles.</p>
+          </a>
+
+          <a href="liste.html" class="group rounded-2xl border border-white/15 bg-white/5 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-primary hover:shadow-glow">
+            <h3 class="font-display text-lg font-semibold text-slate-100">Production & Tech</h3>
+            <p class="mt-2 text-sm text-slate-300">DAW, IA musicale, studio, scene live et materiel.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <div class="fixed bottom-6 right-6 z-[60] bg-neutral-900 border border-white/20 rounded-3xl p-5 w-72 shadow-xl">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fa-solid fa-music text-neoncyan"></i>
+        <p class="font-medium">PLONGEZ VOUS DANS L'UNIVERS</p>
+      </div>
+      <audio controls>
+        <source src="/audio/all-the-stars.mp3" type="audio/mpeg" />
+        Votre navigateur ne supporte pas l'audio.
+      </audio>
+      <p class="text-xs text-slate-400 text-center mt-2">Clique sur ▶ pour écouter l'ambiance</p>
+    </div>
+
+    <footer class="border-t border-white/10 bg-white/10 backdrop-blur-md">
+      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+        <div>
+          <a href="index.html" class="flex items-center gap-3">
+            <i class="fa-solid fa-music text-2xl text-neoncyan" aria-hidden="true"></i>
+            <span class="font-display text-2xl font-bold tracking-tight bg-gradient-to-r from-neoncyan to-neonmagenta bg-clip-text text-transparent">NEON ECHO</span>
+          </a>
+          <p class="mt-3 text-sm text-slate-300">Univers musical moderne: artistes, genres et culture en mode neon.</p>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-200">Navigation</h4>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-neoncyan">Accueil</a></li>
+            <li><a href="liste.html" class="hover:text-neoncyan">Liste d'articles</a></li>
+            <li><a href="article.html" class="hover:text-neoncyan">Detail d'un article</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-200">Ressources</h4>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="#" class="hover:text-neoncyan">Mentions legales</a></li>
+            <li><a href="#" class="hover:text-neoncyan">Politique de confidentialite</a></li>
+            <li><a href="#" class="hover:text-neoncyan">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-200">Contact</h4>
+          <p class="mt-3 text-sm text-slate-300">contact@neon-echo.site</p>
+          <p class="mt-1 text-sm text-slate-300">Abidjan, Côte d'Ivoire</p>
+        </div>
+      </div>
+      <div class="border-t border-white/10 py-4 text-center text-xs text-slate-400">
+        © 2026 NEON ECHO
+      </div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      const current = (window.location.pathname.split('/').pop() || 'Accueil.html').toLowerCase();
+      const navLinks = document.querySelectorAll('a[data-nav]');
+      navLinks.forEach((link) => {
+        link.classList.remove('font-semibold', 'text-neonmagenta');
+        link.classList.add('text-white');
+        if ((link.getAttribute('href') || '').toLowerCase() === current) {
+          link.classList.add('font-semibold', 'text-neonmagenta');
+          link.classList.remove('text-white');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
